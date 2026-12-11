@@ -516,6 +516,96 @@
     @media (prefers-reduced-motion: reduce) {
       *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
     }
+  
+    /* === Ateky Luxury Duotone & Glassmorphic Icon System === */
+    .ateky-ico-badge {
+      display: inline-grid;
+      place-items: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      flex-shrink: 0;
+      vertical-align: middle;
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.24), rgba(56, 189, 248, 0.12));
+      border: 1px solid rgba(167, 139, 250, 0.42);
+      box-shadow: 0 4px 14px rgba(109, 40, 217, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      color: #e9d5ff;
+      transition: transform .22s ease, box-shadow .22s ease;
+    }
+    h2 .ateky-ico-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      margin-right: 4px;
+    }
+    .ateky-ico-badge svg {
+      width: 19px;
+      height: 19px;
+      display: block;
+      filter: drop-shadow(0 0 6px currentColor);
+    }
+    h2 .ateky-ico-badge svg {
+      width: 21px;
+      height: 21px;
+    }
+    .ateky-ico-badge.tone-cyan {
+      background: linear-gradient(135deg, rgba(6, 182, 212, 0.22), rgba(59, 130, 246, 0.14));
+      border-color: rgba(56, 189, 248, 0.44);
+      box-shadow: 0 4px 14px rgba(14, 165, 233, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      color: #7dd3fc;
+    }
+    .ateky-ico-badge.tone-emerald {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.22), rgba(6, 182, 212, 0.12));
+      border-color: rgba(52, 211, 153, 0.44);
+      box-shadow: 0 4px 14px rgba(16, 185, 129, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      color: #6ee7b7;
+    }
+    .ateky-ico-badge.tone-amber {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.22), rgba(217, 119, 6, 0.12));
+      border-color: rgba(251, 191, 36, 0.44);
+      box-shadow: 0 4px 14px rgba(245, 158, 11, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      color: #fcd34d;
+    }
+    .ateky-ico-badge.tone-rose {
+      background: linear-gradient(135deg, rgba(244, 63, 94, 0.22), rgba(185, 28, 28, 0.14));
+      border-color: rgba(251, 113, 133, 0.45);
+      box-shadow: 0 4px 14px rgba(244, 63, 94, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      color: #fda4af;
+    }
+    .ateky-ico-inline {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 1.15em;
+      height: 1.15em;
+      vertical-align: -0.18em;
+      flex-shrink: 0;
+      color: #c4b5fd;
+    }
+    .ateky-ico-inline svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+      filter: drop-shadow(0 0 4px rgba(167, 139, 250, 0.35));
+    }
+    .ateky-ico-inline.tone-cyan { color: #7dd3fc; }
+    .ateky-ico-inline.tone-emerald { color: #6ee7b7; }
+    .ateky-ico-inline.tone-amber { color: #fcd34d; }
+    .ateky-ico-inline.tone-rose { color: #fda4af; }
+    button.active .ateky-ico-inline, .tab-btn.active .ateky-ico-inline, .btn-copy .ateky-ico-inline, .sheet-btn .ateky-ico-inline {
+      color: #ffffff;
+    }
+    .icon-wrap, .card-icon, .sheet-icon-wrap {
+      background: linear-gradient(135deg, rgba(139, 92, 246, 0.24), rgba(56, 189, 248, 0.14)) !important;
+      border: 1px solid rgba(167, 139, 250, 0.42) !important;
+      box-shadow: 0 6px 18px rgba(109, 40, 217, 0.24), inset 0 1px 0 rgba(255, 255, 255, 0.15) !important;
+      border-radius: 12px !important;
+      color: #e9d5ff !important;
+    }
+    .icon-wrap svg, .card-icon svg, .sheet-icon-wrap svg, svg.ui-svg {
+      filter: drop-shadow(0 0 6px rgba(167, 139, 250, 0.45));
+    }
+
   </style>
 </head>
 <body>
@@ -791,31 +881,31 @@
       
     <div class="nav-container">
       <button class="tab-btn active" data-tab="tab-identificacao">
-        <i data-lucide="camera"></i> 1. Identificar ONUs & Vídeos (1 e 2)
+        <span class="ateky-ico-inline tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" fill="currentColor" fill-opacity="0.16"/><circle cx="12" cy="13" r="3.2"/></svg></span> 1. Identificar ONUs & Vídeos (1 e 2)
       </button>
       <button class="tab-btn" data-tab="tab-voltagem">
-        <i data-lucide="zap"></i> 2. Fontes & Voltagens
+        <span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" fill="currentColor" fill-opacity="0.2"/></svg></span> 2. Fontes & Voltagens
       </button>
       <button class="tab-btn" data-tab="tab-modos-vlan">
-        <i data-lucide="network"></i> 3. Bridge vs Router, 3 Planilhas & Vídeo (3)
+        <span class="ateky-ico-inline tone-cyan" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1.5" fill="currentColor" fill-opacity="0.2"/><rect x="16" y="16" width="6" height="6" rx="1.5" fill="currentColor" fill-opacity="0.2"/><rect x="2" y="16" width="6" height="6" rx="1.5" fill="currentColor" fill-opacity="0.2"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg></span> 3. Bridge vs Router, 3 Planilhas & Vídeo (3)
       </button>
       <button class="tab-btn" data-tab="tab-fiberhome-passo">
-        <i data-lucide="check-circle-2"></i> 4. Passo a Passo UNM FiberHome & Vídeo (4)
+        <span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> 4. Passo a Passo UNM FiberHome & Vídeo (4)
       </button>
       <button class="tab-btn" data-tab="tab-zte-passo">
-        <i data-lucide="cpu"></i> 5. Passo a Passo ZTE NetNumen & Vídeo (5)
+        <span class="ateky-ico-inline tone-cyan" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2.5" fill="currentColor" fill-opacity="0.16"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3"/><path d="M15 2v3"/><path d="M9 19v3"/><path d="M15 19v3"/><path d="M2 9h3"/><path d="M2 15h3"/><path d="M19 9h3"/><path d="M19 15h3"/></svg></span> 5. Passo a Passo ZTE NetNumen & Vídeo (5)
       </button>
       <button class="tab-btn" data-tab="tab-neutral">
-        <i data-lucide="share-2"></i> 6. Redes Neutras (Neutral)
+        <span class="ateky-ico-inline tone-cyan" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3" fill="currentColor" fill-opacity="0.2"/><circle cx="6" cy="12" r="3" fill="currentColor" fill-opacity="0.2"/><circle cx="18" cy="19" r="3" fill="currentColor" fill-opacity="0.2"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg></span> 6. Redes Neutras (Neutral)
       </button>
       <button class="tab-btn" data-tab="tab-forward-rompimento">
-        <i data-lucide="alert-triangle"></i> 7. Port Forward & Rompimentos
+        <span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" fill="currentColor" fill-opacity="0.16"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.6" fill="currentColor"/></svg></span> 7. Port Forward & Rompimentos
       </button>
       <button class="tab-btn" data-tab="tab-videos">
-        <i data-lucide="play-circle"></i> 8. Central de Vídeos (Todos os 7)
+        <span class="ateky-ico-inline tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.16"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor" fill-opacity="0.25"/></svg></span> 8. Central de Vídeos (Todos os 7)
       </button>
       <button class="tab-btn" data-tab="tab-avaliacao">
-        <i data-lucide="qr-code"></i> 9. Avaliação Oficial (QR Code)
+        <span class="ateky-ico-inline tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="6" height="6" x="3" y="3" rx="1" fill="currentColor" fill-opacity="0.18"/><rect width="6" height="6" x="15" y="3" rx="1" fill="currentColor" fill-opacity="0.18"/><rect width="6" height="6" x="3" y="15" rx="1" fill="currentColor" fill-opacity="0.18"/><path d="M15 15h3v3"/><path d="M21 15v.01"/><path d="M15 21h6"/></svg></span> 9. Avaliação Oficial (QR Code)
       </button>
     </div>
   
@@ -830,7 +920,7 @@
     <section class="tab-content-panel active" id="tab-identificacao">
       <div class="section-hero-card">
         <div class="section-hero-text">
-          <h2><i data-lucide="camera" class="anim-float" style="color:var(--navy);"></i> Galeria de Identificação de Equipamentos & Vídeos da Pasta</h2>
+          <h2><span class="ateky-ico-badge tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z" fill="currentColor" fill-opacity="0.16"/><circle cx="12" cy="13" r="3.2"/></svg></span> Galeria de Identificação de Equipamentos & Vídeos da Pasta</h2>
           <p>Reconheça visualmente cada modelo de ONU e acessório em campo, com vídeos explicativos e fotos detalhadas.</p>
         </div>
       </div>
@@ -839,10 +929,10 @@
       <div class="video-highlight-box">
         <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;flex-wrap:wrap;gap:8px;">
           <span class="video-tag red-tag">
-            <i data-lucide="video"></i> VÍDEO AULA 1 • IDENTIFICAÇÃO DE HARDWARE E PORTAS
+            <span class="ateky-ico-inline tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="15" height="14" x="2" y="5" rx="2.5" fill="currentColor" fill-opacity="0.17"/><polygon points="22 7 17 12 22 17 22 7" fill="currentColor" fill-opacity="0.17"/></svg></span> VÍDEO AULA 1 • IDENTIFICAÇÃO DE HARDWARE E PORTAS
           </span>
           <span style="font-size:0.88rem;font-weight:700;color:var(--navy);display:inline-flex;align-items:center;gap:6px;">
-            <i data-lucide="clock"></i> Duração: ~1:28 min • 1080p HD
+            <span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.15"/><polyline points="12 7 12 12 15.5 14"/></svg></span> Duração: ~1:28 min • 1080p HD
           </span>
         </div>
         <h3 style="font-size:1.35rem;font-weight:900;color:var(--navy-dark);margin-bottom:8px;">
@@ -863,10 +953,10 @@
       <div class="video-highlight-box" style="margin-bottom:28px;">
         <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;flex-wrap:wrap;gap:8px;">
           <span class="video-tag">
-            <i data-lucide="video"></i> VÍDEO AULA 2 • MENUS INTERNOS E POTÊNCIA ÓPTICA
+            <span class="ateky-ico-inline tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="15" height="14" x="2" y="5" rx="2.5" fill="currentColor" fill-opacity="0.17"/><polygon points="22 7 17 12 22 17 22 7" fill="currentColor" fill-opacity="0.17"/></svg></span> VÍDEO AULA 2 • MENUS INTERNOS E POTÊNCIA ÓPTICA
           </span>
           <span style="font-size:0.88rem;font-weight:700;color:var(--navy);display:inline-flex;align-items:center;gap:6px;">
-            <i data-lucide="clock"></i> Duração: ~7:01 min • 1080p HD
+            <span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.15"/><polyline points="12 7 12 12 15.5 14"/></svg></span> Duração: ~7:01 min • 1080p HD
           </span>
         </div>
         <h3 style="font-size:1.35rem;font-weight:900;color:var(--navy-dark);margin-bottom:8px;">
@@ -887,7 +977,7 @@
       <div class="content-card">
         <div class="card-header-bar">
           <div class="card-header-title">
-            <i data-lucide="image" style="color:var(--navy);"></i> Galeria de Modelos Homologados da Ateky
+            <span class="ateky-ico-badge tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="3" fill="currentColor" fill-opacity="0.15"/><circle cx="9" cy="9" r="1.8"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg></span> Galeria de Modelos Homologados da Ateky
           </div>
         </div>
 
@@ -945,7 +1035,7 @@
                 <li><strong>LEDs:</strong> Power, PON, LOS, LAN1-4, Phone, 2.4G, 5G</li>
               </ul>
               <div class="alert-box alert-danger" style="margin:0;padding:8px 12px;font-size:0.8rem;">
-                <i data-lucide="alert-octagon"></i> Luz LOS piscando vermelho = falta de sinal óptico na fibra.
+                <span class="ateky-ico-badge tone-rose" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2" fill="currentColor" fill-opacity="0.16"/><line x1="12" y1="8" x2="12" y2="12.5"/><circle cx="12" cy="16" r="0.6" fill="currentColor"/></svg></span> Luz LOS piscando vermelho = falta de sinal óptico na fibra.
               </div>
             </div>
           </div>
@@ -1144,14 +1234,14 @@
     <section class="tab-content-panel" id="tab-voltagem">
       <div class="section-hero-card">
         <div class="section-hero-text">
-          <h2><i data-lucide="zap" class="anim-pulse" style="color:var(--navy);"></i> Tabela Oficial de Fontes & Voltagens</h2>
+          <h2><span class="ateky-ico-badge tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" fill="currentColor" fill-opacity="0.2"/></svg></span> Tabela Oficial de Fontes & Voltagens</h2>
           <p>O uso de fonte incompatível é a principal causa oculta de quedas intermitentes e queimas de equipamentos em campo.</p>
         </div>
       </div>
 
       <div class="content-card">
         <div class="alert-box alert-danger">
-          <i data-lucide="alert-triangle"></i>
+          <span class="ateky-ico-badge tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" fill="currentColor" fill-opacity="0.16"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.6" fill="currentColor"/></svg></span>
           <div>
             <strong>REGRA DE OURO DAS FONTES DE ALIMENTAÇÃO:</strong><br>
             Você <strong>pode usar fonte com amperagem (A) maior</strong> (exemplo: fonte 12V 2.0A em equipamento de 12V 1.0A ou 12V 0.5A).<br>
@@ -1167,9 +1257,9 @@
               <div class="voltage-amp">2.0 A (2000 mA)</div>
             </div>
             <ul class="voltage-list">
-              <li><i data-lucide="check-circle-2"></i> ATA de Telefonia VoIP</li>
-              <li><i data-lucide="check-circle-2"></i> Smartbox / Receptores TV</li>
-              <li><i data-lucide="shield-alert" style="color:var(--red-main);"></i> NUNCA ligar fonte 9V ou 12V (queima imediata)</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> ATA de Telefonia VoIP</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> Smartbox / Receptores TV</li>
+              <li><span class="ateky-ico-inline tone-rose" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" fill="currentColor" fill-opacity="0.17"/><path d="M12 8v4"/><circle cx="12" cy="16" r="0.6" fill="currentColor"/></svg></span> NUNCA ligar fonte 9V ou 12V (queima imediata)</li>
             </ul>
           </div>
 
@@ -1180,10 +1270,10 @@
               <div class="voltage-amp">0.5 A (500 mA)</div>
             </div>
             <ul class="voltage-list">
-              <li><i data-lucide="check-circle-2"></i> ONU Mini Compacta</li>
-              <li><i data-lucide="check-circle-2"></i> ONU ZTE sem telefonia</li>
-              <li><i data-lucide="check-circle-2"></i> ONU Huawei sem telefonia</li>
-              <li><i data-lucide="check-circle-2"></i> Pode substituir por 12V 1A ou 12V 2A</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> ONU Mini Compacta</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> ONU ZTE sem telefonia</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> ONU Huawei sem telefonia</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> Pode substituir por 12V 1A ou 12V 2A</li>
             </ul>
           </div>
 
@@ -1194,11 +1284,11 @@
               <div class="voltage-amp">1.0 A (1000 mA)</div>
             </div>
             <ul class="voltage-list">
-              <li><i data-lucide="check-circle-2"></i> Roteador Huawei V2 / V3 / AX2</li>
-              <li><i data-lucide="check-circle-2"></i> Roteador ZTE Gigabit</li>
-              <li><i data-lucide="check-circle-2"></i> Roteador TP-Link C5</li>
-              <li><i data-lucide="check-circle-2"></i> ONU B7G / ONU FG</li>
-              <li><i data-lucide="check-circle-2"></i> ONU ZTE / Huawei com telefonia</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> Roteador Huawei V2 / V3 / AX2</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> Roteador ZTE Gigabit</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> Roteador TP-Link C5</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> ONU B7G / ONU FG</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> ONU ZTE / Huawei com telefonia</li>
             </ul>
           </div>
 
@@ -1209,10 +1299,10 @@
               <div class="voltage-amp">1.5 A (1500 mA)</div>
             </div>
             <ul class="voltage-list">
-              <li><i data-lucide="check-circle-2"></i> ONU FiberHome HG6245D Wi-Fi</li>
-              <li><i data-lucide="check-circle-2"></i> ONU 04F1 Dual Band</li>
-              <li><i data-lucide="check-circle-2"></i> ONU HG Wi-Fi AC</li>
-              <li><i data-lucide="check-circle-2"></i> Pode substituir por 12V 2.0A</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> ONU FiberHome HG6245D Wi-Fi</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> ONU 04F1 Dual Band</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> ONU HG Wi-Fi AC</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> Pode substituir por 12V 2.0A</li>
             </ul>
           </div>
 
@@ -1223,9 +1313,9 @@
               <div class="voltage-amp" style="background:var(--navy);color:#ffffff;">2.0 A (UNIVERSAL)</div>
             </div>
             <ul class="voltage-list">
-              <li><i data-lucide="check-circle-2" style="color:var(--navy);"></i> <strong>Substituto universal seguro</strong></li>
-              <li><i data-lucide="check-circle-2" style="color:var(--navy);"></i> Atende qualquer aparelho 12V (0.5A, 1A ou 1.5A)</li>
-              <li><i data-lucide="check-circle-2" style="color:var(--navy);"></i> O equipamento consome apenas a corrente que necessita</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> <strong>Substituto universal seguro</strong></li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> Atende qualquer aparelho 12V (0.5A, 1A ou 1.5A)</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> O equipamento consome apenas a corrente que necessita</li>
             </ul>
           </div>
 
@@ -1236,9 +1326,9 @@
               <div class="voltage-amp">0.6 A (600 mA)</div>
             </div>
             <ul class="voltage-list">
-              <li><i data-lucide="alert-circle" style="color:var(--red-main);"></i> Roteador TP-Link Archer C20 (3 antenas)</li>
-              <li><i data-lucide="alert-circle" style="color:var(--red-main);"></i> Switches TP-Link de condomínio</li>
-              <li><i data-lucide="x-circle" style="color:var(--red-main);"></i> <strong>ALERTA MÁXIMO:</strong> Se ligar em roteador 12V causa quedas contínuas de conexão!</li>
+              <li><span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.16"/><line x1="12" y1="8" x2="12" y2="12.5"/><circle cx="12" cy="16" r="0.6" fill="currentColor"/></svg></span> Roteador TP-Link Archer C20 (3 antenas)</li>
+              <li><span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.16"/><line x1="12" y1="8" x2="12" y2="12.5"/><circle cx="12" cy="16" r="0.6" fill="currentColor"/></svg></span> Switches TP-Link de condomínio</li>
+              <li><span class="ateky-ico-inline tone-rose" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.16"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg></span> <strong>ALERTA MÁXIMO:</strong> Se ligar em roteador 12V causa quedas contínuas de conexão!</li>
             </ul>
           </div>
 
@@ -1249,9 +1339,9 @@
               <div class="voltage-amp">0.38 A a 0.5 A</div>
             </div>
             <ul class="voltage-list">
-              <li><i data-lucide="check-circle-2"></i> RB MikroTik hEX (RB750Gr3)</li>
-              <li><i data-lucide="check-circle-2"></i> Antenas Ubiquiti airMAX</li>
-              <li><i data-lucide="check-circle-2"></i> UniFi AP AC Lite / Mesh</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> RB MikroTik hEX (RB750Gr3)</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> Antenas Ubiquiti airMAX</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> UniFi AP AC Lite / Mesh</li>
             </ul>
           </div>
 
@@ -1262,9 +1352,9 @@
               <div class="voltage-amp">0.5 A (802.3af/at)</div>
             </div>
             <ul class="voltage-list">
-              <li><i data-lucide="check-circle-2"></i> UniFi Wi-Fi 6 (U6-Lite, U6-Pro, U6-LR)</li>
-              <li><i data-lucide="check-circle-2"></i> UniFi AC HD / XG</li>
-              <li><i data-lucide="shield-alert" style="color:var(--red-main);"></i> Não liga em injetor 24V passivo</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> UniFi Wi-Fi 6 (U6-Lite, U6-Pro, U6-LR)</li>
+              <li><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> UniFi AC HD / XG</li>
+              <li><span class="ateky-ico-inline tone-rose" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" fill="currentColor" fill-opacity="0.17"/><path d="M12 8v4"/><circle cx="12" cy="16" r="0.6" fill="currentColor"/></svg></span> Não liga em injetor 24V passivo</li>
             </ul>
           </div>
         </div>
@@ -1272,7 +1362,7 @@
         <!-- Calculadora de Compatibilidade Interativa -->
         <div class="calc-container">
           <h3 style="color:var(--navy-dark);font-size:1.15rem;font-weight:800;margin-bottom:14px;display:flex;align-items:center;gap:8px;">
-            <i data-lucide="calculator" class="anim-float" style="color:var(--red-main);"></i> Calculadora Interativa de Compatibilidade de Fonte
+            <span class="ateky-ico-badge tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="20" x="4" y="2" rx="2" fill="currentColor" fill-opacity="0.15"/><line x1="8" x2="16" y1="6" y2="6"/><line x1="16" x2="16" y1="14" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg></span> Calculadora Interativa de Compatibilidade de Fonte
           </h3>
           <div class="calc-grid">
             <div class="calc-select-wrap">
@@ -1307,7 +1397,7 @@
     <section class="tab-content-panel" id="tab-modos-vlan">
       <div class="section-hero-card">
         <div class="section-hero-text">
-          <h2><i data-lucide="network" class="anim-float" style="color:var(--navy);"></i> Modos de Operação, 3 Planilhas de VLAN & Vídeo 3</h2>
+          <h2><span class="ateky-ico-badge tone-cyan" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1.5" fill="currentColor" fill-opacity="0.2"/><rect x="16" y="16" width="6" height="6" rx="1.5" fill="currentColor" fill-opacity="0.2"/><rect x="2" y="16" width="6" height="6" rx="1.5" fill="currentColor" fill-opacity="0.2"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg></span> Modos de Operação, 3 Planilhas de VLAN & Vídeo 3</h2>
           <p>Entenda a separação entre Bridge e Router, consulte as 3 planilhas oficiais de mapeamento de VLAN da Ateky e assista à explicação em vídeo.</p>
         </div>
       </div>
@@ -1316,10 +1406,10 @@
       <div class="video-highlight-box" style="margin-bottom:26px;">
         <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;flex-wrap:wrap;gap:8px;">
           <span class="video-tag red-tag">
-            <i data-lucide="video"></i> VÍDEO AULA 3 • MODO BRIDGE VS MODO ROUTER
+            <span class="ateky-ico-inline tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="15" height="14" x="2" y="5" rx="2.5" fill="currentColor" fill-opacity="0.17"/><polygon points="22 7 17 12 22 17 22 7" fill="currentColor" fill-opacity="0.17"/></svg></span> VÍDEO AULA 3 • MODO BRIDGE VS MODO ROUTER
           </span>
           <span style="font-size:0.88rem;font-weight:700;color:var(--navy);display:inline-flex;align-items:center;gap:6px;">
-            <i data-lucide="clock"></i> Duração: ~7:22 min • 1080p HD
+            <span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.15"/><polyline points="12 7 12 12 15.5 14"/></svg></span> Duração: ~7:22 min • 1080p HD
           </span>
         </div>
         <h3 style="font-size:1.35rem;font-weight:900;color:var(--navy-dark);margin-bottom:8px;">
@@ -1340,7 +1430,7 @@
       <div class="content-card" style="border:2px solid var(--navy-border);">
         <div class="card-header-bar">
           <div class="card-header-title">
-            <i data-lucide="file-spreadsheet" style="color:var(--red-main);"></i> As 3 Planilhas Oficiais de Mapeamento de VLANs da Ateky
+            <span class="ateky-ico-badge tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" fill="currentColor" fill-opacity="0.15"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M8 13h2"/><path d="M14 13h2"/><path d="M8 17h2"/><path d="M14 17h2"/></svg></span> As 3 Planilhas Oficiais de Mapeamento de VLANs da Ateky
           </div>
         </div>
         <p style="color:var(--text-muted);font-size:0.95rem;margin-bottom:18px;line-height:1.6;">
@@ -1352,7 +1442,7 @@
           <div class="sheet-card red-accent">
             <div>
               <div class="sheet-icon-title">
-                <div class="sheet-icon-wrap" style="color:var(--red-main);background:var(--red-subtle);"><i data-lucide="database"></i></div>
+                <div class="sheet-icon-wrap" style="color:var(--red-main);background:var(--red-subtle);"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3" fill="currentColor" fill-opacity="0.22"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5" fill="currentColor" fill-opacity="0.12"/><path d="M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg></div>
                 <div class="sheet-title">Planilha 1 • Geral de VLANs & OLTs</div>
               </div>
               <div class="sheet-desc">
@@ -1360,7 +1450,7 @@
               </div>
             </div>
             <a href="https://docs.google.com/spreadsheets/d/1B3YvJPREJpgNs9DG3Z1zkxCnTEeGly3omvu9tMKOt8o/edit?gid=0#gid=0" target="_blank" rel="noopener noreferrer" class="sheet-btn red-btn">
-              <i data-lucide="external-link"></i> Abrir Planilha 1 (Geral OLTs) ↗
+              <span class="ateky-ico-inline tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" fill="currentColor" fill-opacity="0.12"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg></span> Abrir Planilha 1 (Geral OLTs) ↗
             </a>
           </div>
 
@@ -1368,7 +1458,7 @@
           <div class="sheet-card">
             <div>
               <div class="sheet-icon-title">
-                <div class="sheet-icon-wrap"><i data-lucide="map-pin"></i></div>
+                <div class="sheet-icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" fill="currentColor" fill-opacity="0.17"/><circle cx="12" cy="10" r="3"/></svg></div>
                 <div class="sheet-title">Planilha 2 • Mapeamento por Região & PON</div>
               </div>
               <div class="sheet-desc">
@@ -1376,7 +1466,7 @@
               </div>
             </div>
             <a href="https://docs.google.com/spreadsheets/d/1irTGn7vg7bCSDaPycqbHPSRzyct4Gtz-tWeSWMaiKus/edit#gid=3033397" target="_blank" rel="noopener noreferrer" class="sheet-btn">
-              <i data-lucide="external-link"></i> Abrir Planilha 2 (Região/PON) ↗
+              <span class="ateky-ico-inline tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" fill="currentColor" fill-opacity="0.12"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg></span> Abrir Planilha 2 (Região/PON) ↗
             </a>
           </div>
 
@@ -1384,7 +1474,7 @@
           <div class="sheet-card">
             <div>
               <div class="sheet-icon-title">
-                <div class="sheet-icon-wrap"><i data-lucide="user-check"></i></div>
+                <div class="sheet-icon-wrap"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8.5" cy="7" r="4" fill="currentColor" fill-opacity="0.18"/><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" fill="currentColor" fill-opacity="0.12"/><polyline points="16 11 18 13 22 9"/></svg></div>
                 <div class="sheet-title">Planilha 3 • Ativação & Cadastro Ateky</div>
               </div>
               <div class="sheet-desc">
@@ -1392,7 +1482,7 @@
               </div>
             </div>
             <a href="https://docs.google.com/spreadsheets/d/1SqVbPxZaMeLM7BkdEsZDUBgJTv9LdcMyR_8BsIXZFRs/edit#gid=132030146" target="_blank" rel="noopener noreferrer" class="sheet-btn">
-              <i data-lucide="external-link"></i> Abrir Planilha 3 (Ativação) ↗
+              <span class="ateky-ico-inline tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" fill="currentColor" fill-opacity="0.12"/><polyline points="15 3 21 3 21 9"/><line x1="10" x2="21" y1="14" y2="3"/></svg></span> Abrir Planilha 3 (Ativação) ↗
             </a>
           </div>
         </div>
@@ -1400,7 +1490,7 @@
         <!-- Decodificador de VLAN Interativo -->
         <div style="background:#070B1D;border:1px solid rgba(109,40,217,0.45);border-radius:var(--radius-md);padding:22px;margin-top:20px;">
           <h4 style="font-weight:800;color:#F5F3FF;margin-bottom:8px;display:flex;align-items:center;gap:8px;">
-            <i data-lucide="binary" style="color:#a78bfa;"></i> Auxiliar de Consulta de VLAN por OLT (OLT + Placa + PON)
+            <span class="ateky-ico-badge tone-cyan" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4" fill="currentColor" fill-opacity="0.14" stroke="none"/><rect x="14" y="14" width="4" height="6" rx="2"/><rect x="6" y="4" width="4" height="6" rx="2"/><path d="M6 20h4"/><path d="M14 10h4"/><path d="M6 14h2v6"/><path d="M14 4h2v6"/></svg></span> Auxiliar de Consulta de VLAN por OLT (OLT + Placa + PON)
           </h4>
           <p style="font-size:0.88rem;color:#c4b5fd;margin-bottom:14px;">
             Selecione a <strong>OLT</strong>, informe a <strong>Placa (Slot)</strong> e a <strong>Porta PON</strong> para consultar a VLAN oficial mapeada nas planilhas da Ateky:
@@ -1455,7 +1545,7 @@
               <input type="number" id="vlan-pon-input" value="1" min="1" max="32" style="padding:9px 12px;border:1px solid rgba(109,40,217,0.55);border-radius:8px;width:140px;background:#0c132e;color:#F5F3FF;font-weight:700;font-size:0.9rem;">
             </div>
             <button type="button" id="btn-calc-vlan" class="btn-copy" style="padding:10px 18px;font-size:0.86rem;background:linear-gradient(135deg,#6D28D9,#4c1d95);border-color:#a78bfa;">
-              <i data-lucide="arrow-right"></i> Consultar VLAN
+              <span class="ateky-ico-inline tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.12" stroke="none"/><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span> Consultar VLAN
             </button>
           </div>
           <div id="vlan-olt-hint" style="font-size:0.8rem;color:#94a3b8;margin-top:10px;"></div>
@@ -1558,7 +1648,7 @@
 
         <!-- Identificadores -->
         <h3 style="font-size:1.15rem;font-weight:800;color:var(--navy-dark);margin:24px 0 12px;display:flex;align-items:center;gap:8px;">
-          <i data-lucide="key" style="color:var(--red-main);"></i> Chaves de Identificação nos Sistemas
+          <span class="ateky-ico-badge tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7.5" cy="15.5" r="5" fill="currentColor" fill-opacity="0.18"/><path d="m21 2-9.6 9.6"/><path d="m15.5 7.5 3 3L22 7l-3-3"/></svg></span> Chaves de Identificação nos Sistemas
         </h3>
 
         <table class="styled-table">
@@ -1606,7 +1696,7 @@
     <section class="tab-content-panel" id="tab-fiberhome-passo">
       <div class="section-hero-card">
         <div class="section-hero-text">
-          <h2><i data-lucide="check-circle-2" class="anim-float" style="color:var(--navy);"></i> Passo a Passo Ilustrado: FiberHome em Bridge (AtekyWiki PDF)</h2>
+          <h2><span class="ateky-ico-badge tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.18"/><path d="m8.5 12.5 2.3 2.3 4.8-5"/></svg></span> Passo a Passo Ilustrado: FiberHome em Bridge (AtekyWiki PDF)</h2>
           <p>Instruções oficiais extraídas da documentação técnica AtekyWiki com prints reais das telas do IXC e UNM + Vídeo Aula da Pasta.</p>
         </div>
       </div>
@@ -1615,10 +1705,10 @@
       <div class="video-highlight-box" style="margin-bottom:28px;">
         <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;flex-wrap:wrap;gap:8px;">
           <span class="video-tag red-tag">
-            <i data-lucide="video"></i> VÍDEO AULA 4 • PROVISIONAMENTO BRIDGE NO UNM
+            <span class="ateky-ico-inline tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="15" height="14" x="2" y="5" rx="2.5" fill="currentColor" fill-opacity="0.17"/><polygon points="22 7 17 12 22 17 22 7" fill="currentColor" fill-opacity="0.17"/></svg></span> VÍDEO AULA 4 • PROVISIONAMENTO BRIDGE NO UNM
           </span>
           <span style="font-size:0.88rem;font-weight:700;color:var(--navy);display:inline-flex;align-items:center;gap:6px;">
-            <i data-lucide="clock"></i> Duração: ~13:41 min • 1080p HD
+            <span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.15"/><polyline points="12 7 12 12 15.5 14"/></svg></span> Duração: ~13:41 min • 1080p HD
           </span>
         </div>
         <h3 style="font-size:1.35rem;font-weight:900;color:var(--navy-dark);margin-bottom:8px;">
@@ -1639,7 +1729,7 @@
       <div class="content-card">
         <div class="card-header-bar">
           <div class="card-header-title">
-            <i data-lucide="sliders" style="color:var(--navy);"></i> Etapa 1 • Linkar Manualmente na OLT pelo UNM
+            <span class="ateky-ico-badge tone-cyan" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="4" y1="21" y2="14"/><line x1="4" x2="4" y1="10" y2="3"/><line x1="12" x2="12" y1="21" y2="12"/><line x1="12" x2="12" y1="8" y2="3"/><line x1="20" x2="20" y1="21" y2="16"/><line x1="20" x2="20" y1="12" y2="3"/><circle cx="4" cy="12" r="2" fill="currentColor" fill-opacity="0.25"/><circle cx="12" cy="10" r="2" fill="currentColor" fill-opacity="0.25"/><circle cx="20" cy="14" r="2" fill="currentColor" fill-opacity="0.25"/></svg></span> Etapa 1 • Linkar Manualmente na OLT pelo UNM
           </div>
         </div>
 
@@ -1707,7 +1797,7 @@
       <div class="content-card">
         <div class="card-header-bar">
           <div class="card-header-title">
-            <i data-lucide="network" style="color:var(--navy);"></i> Etapa 2 • Inserir VLAN em Bridge e Nomear a ONU
+            <span class="ateky-ico-badge tone-cyan" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1.5" fill="currentColor" fill-opacity="0.2"/><rect x="16" y="16" width="6" height="6" rx="1.5" fill="currentColor" fill-opacity="0.2"/><rect x="2" y="16" width="6" height="6" rx="1.5" fill="currentColor" fill-opacity="0.2"/><path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3"/><path d="M12 12V8"/></svg></span> Etapa 2 • Inserir VLAN em Bridge e Nomear a ONU
           </div>
         </div>
 
@@ -1780,7 +1870,7 @@
     <section class="tab-content-panel" id="tab-zte-passo">
       <div class="section-hero-card">
         <div class="section-hero-text">
-          <h2><i data-lucide="cpu" class="anim-float" style="color:var(--navy);"></i> Passo a Passo Ilustrado: ZTE NetNumen (AtekyWiki PDF)</h2>
+          <h2><span class="ateky-ico-badge tone-cyan" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="5" width="14" height="14" rx="2.5" fill="currentColor" fill-opacity="0.16"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 2v3"/><path d="M15 2v3"/><path d="M9 19v3"/><path d="M15 19v3"/><path d="M2 9h3"/><path d="M2 15h3"/><path d="M19 9h3"/><path d="M19 15h3"/></svg></span> Passo a Passo Ilustrado: ZTE NetNumen (AtekyWiki PDF)</h2>
           <p>Manual oficial de pesquisa por SN, localização de OLT/Placa/PON no IXC, verificação de potência óptica da caixa, portas LAN e linkagem manual com prints.</p>
         </div>
       </div>
@@ -1789,10 +1879,10 @@
       <div class="video-highlight-box" style="margin-bottom:28px;">
         <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:12px;flex-wrap:wrap;gap:8px;">
           <span class="video-tag red-tag">
-            <i data-lucide="video"></i> VÍDEO AULA 5 • PROVISIONAMENTO ROUTER NO NETNUMEN
+            <span class="ateky-ico-inline tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="15" height="14" x="2" y="5" rx="2.5" fill="currentColor" fill-opacity="0.17"/><polygon points="22 7 17 12 22 17 22 7" fill="currentColor" fill-opacity="0.17"/></svg></span> VÍDEO AULA 5 • PROVISIONAMENTO ROUTER NO NETNUMEN
           </span>
           <span style="font-size:0.88rem;font-weight:700;color:var(--navy);display:inline-flex;align-items:center;gap:6px;">
-            <i data-lucide="clock"></i> Duração: ~16:45 min • 1080p HD
+            <span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.15"/><polyline points="12 7 12 12 15.5 14"/></svg></span> Duração: ~16:45 min • 1080p HD
           </span>
         </div>
         <h3 style="font-size:1.35rem;font-weight:900;color:var(--navy-dark);margin-bottom:8px;">
@@ -1815,7 +1905,7 @@
             <span class="video-tag red-tag" style="margin:0;">Vídeo Prático • Aula Completa Router</span>
           </div>
           <span style="font-size:0.88rem;font-weight:700;color:var(--navy);display:inline-flex;align-items:center;gap:6px;">
-            <i data-lucide="clock"></i> Duração: ~13:24 min • 1080p HD
+            <span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.15"/><polyline points="12 7 12 12 15.5 14"/></svg></span> Duração: ~13:24 min • 1080p HD
           </span>
         </div>
         <h3 style="font-size:1.35rem;font-weight:900;color:var(--navy-dark);margin-bottom:8px;">
@@ -1836,7 +1926,7 @@
       <div class="content-card">
         <div class="card-header-bar">
           <div class="card-header-title">
-            <i data-lucide="search" style="color:var(--navy);"></i> 1. Como Pesquisar ONU no NetNumen & Localizar Dados no IXC
+            <span class="ateky-ico-badge tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7.5" fill="currentColor" fill-opacity="0.16"/><path d="m21 21-4.35-4.35"/></svg></span> 1. Como Pesquisar ONU no NetNumen & Localizar Dados no IXC
           </div>
         </div>
 
@@ -1882,7 +1972,7 @@
       <div class="content-card">
         <div class="card-header-bar">
           <div class="card-header-title">
-            <i data-lucide="activity" style="color:var(--navy);"></i> 2. Diagnóstico de Sinal (RX) e Status das Portas LAN
+            <span class="ateky-ico-badge tone-cyan" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="4" fill="currentColor" fill-opacity="0.14" stroke="none"/><path d="M3 12h4l2.5-6 5 12 2.5-6H21"/></svg></span> 2. Diagnóstico de Sinal (RX) e Status das Portas LAN
           </div>
         </div>
 
@@ -1962,7 +2052,7 @@
             <span class="video-tag red-tag" style="margin:0;">Vídeo Prático • Desprovisionamento</span>
           </div>
           <span style="font-size:0.88rem;font-weight:700;color:var(--navy);display:inline-flex;align-items:center;gap:6px;">
-            <i data-lucide="clock"></i> Duração: ~08:43 min • 720p HD
+            <span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.15"/><polyline points="12 7 12 12 15.5 14"/></svg></span> Duração: ~08:43 min • 720p HD
           </span>
         </div>
         <h3 style="font-size:1.35rem;font-weight:900;color:var(--navy-dark);margin-bottom:8px;">
@@ -1986,14 +2076,14 @@
     <section class="tab-content-panel" id="tab-neutral">
       <div class="section-hero-card">
         <div class="section-hero-text">
-          <h2><i data-lucide="share-2" class="anim-spin" style="color:var(--navy);"></i> Redes Neutras: Ponto Sat & Banda Turbo (Neutral Wiki PDF)</h2>
+          <h2><span class="ateky-ico-badge tone-cyan" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3" fill="currentColor" fill-opacity="0.2"/><circle cx="6" cy="12" r="3" fill="currentColor" fill-opacity="0.2"/><circle cx="18" cy="19" r="3" fill="currentColor" fill-opacity="0.2"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg></span> Redes Neutras: Ponto Sat & Banda Turbo (Neutral Wiki PDF)</h2>
           <p>Diretrizes operacionais extraídas dos manuais da Ateky para provisionamento e reservas no portal Neutral.</p>
         </div>
       </div>
 
       <div class="content-card">
         <div class="alert-box alert-danger">
-          <i data-lucide="shield-alert"></i>
+          <span class="ateky-ico-badge tone-rose" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" fill="currentColor" fill-opacity="0.17"/><path d="M12 8v4"/><circle cx="12" cy="16" r="0.6" fill="currentColor"/></svg></span>
           <div>
             <strong>REGRAS INEGOCIÁVEIS DE REDE NEUTRA:</strong><br>
             • <strong>Clientes Residenciais:</strong> 100% do provisionamento <strong>deve ser feito dentro do NEUTRAL</strong>. Se solicitarem manual, deve-se investigar a causa e não realizar provisionamento manual sem autorização formal.<br>
@@ -2046,7 +2136,7 @@
     <section class="tab-content-panel" id="tab-forward-rompimento">
       <div class="section-hero-card">
         <div class="section-hero-text">
-          <h2><i data-lucide="alert-triangle" class="anim-pulse" style="color:var(--navy);"></i> Port Forwarding (7681) & Script de Rompimento</h2>
+          <h2><span class="ateky-ico-badge tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z" fill="currentColor" fill-opacity="0.16"/><line x1="12" y1="9" x2="12" y2="13.5"/><circle cx="12" cy="17" r="0.6" fill="currentColor"/></svg></span> Port Forwarding (7681) & Script de Rompimento</h2>
           <p>Aprenda a acessar remotamente roteadores atrás de ONUs e o protocolo oficial para detecção de rompimentos em massa.</p>
         </div>
       </div>
@@ -2054,7 +2144,7 @@
       <div class="content-card">
         <div class="card-header-bar">
           <div class="card-header-title">
-            <i data-lucide="shuffle" style="color:var(--navy);"></i> Encaminhamento de Portas (ONU -> Roteador)
+            <span class="ateky-ico-badge tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 18h1.4c1.3 0 2.5-.6 3.3-1.7l6.1-8.6c.7-1.1 2-1.7 3.3-1.7H22"/><path d="m18 2 4 4-4 4"/><path d="M2 6h1.9c1.5 0 2.9.9 3.6 2.2"/><path d="M22 18h-5.9c-1.3 0-2.6-.7-3.3-1.8l-.5-.8"/><path d="m18 14 4 4-4 4"/></svg></span> Encaminhamento de Portas (ONU -> Roteador)
           </div>
         </div>
 
@@ -2115,12 +2205,12 @@
         <!-- Rompimentos Massivos -->
         <div class="card-header-bar" style="margin-top:36px;">
           <div class="card-header-title" style="color:var(--red-main);">
-            <i data-lucide="flame" style="color:var(--red-main);"></i> Protocolo de Rompimentos Massivos
+            <span class="ateky-ico-badge tone-rose" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" fill="currentColor" fill-opacity="0.18"/></svg></span> Protocolo de Rompimentos Massivos
           </div>
         </div>
 
         <div class="alert-box alert-danger">
-          <i data-lucide="alert-octagon"></i>
+          <span class="ateky-ico-badge tone-rose" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2" fill="currentColor" fill-opacity="0.16"/><line x1="12" y1="8" x2="12" y2="12.5"/><circle cx="12" cy="16" r="0.6" fill="currentColor"/></svg></span>
           <div>
             <strong>CRITÉRIO MANDATÓRIO DE ROMPIMENTO:</strong><br>
             Rompimento <strong>SÓ É CONFIRMADO</strong> quando a <strong>caixa inteira</strong> ou a <strong>Placa + PON</strong> estiver com a maioria ou totalidade dos clientes com status <em>OFFLINE / LINKLOSS</em> no <strong>mesmo horário (Last Offline Time)</strong>.<br>
@@ -2131,10 +2221,10 @@
         <div style="background:#0c132e;border:1px solid rgba(167,139,250,0.35);border-radius:var(--radius-md);padding:20px;color:#fff;margin:20px 0;border-left:5px solid #8b5cf6;">
           <div class="copy-header">
             <div style="font-weight:900;color:#ffffff;font-size:1rem;display:flex;align-items:center;gap:8px;">
-              <i data-lucide="message-square" style="color:var(--red-light);"></i> Script Oficial para Anúncio no Grupo CS + NOC
+              <span class="ateky-ico-inline tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" fill="currentColor" fill-opacity="0.16"/></svg></span> Script Oficial para Anúncio no Grupo CS + NOC
             </div>
             <button type="button" class="btn-copy" id="btn-copy-rompimento" style="background:var(--red-main);">
-              <i data-lucide="copy"></i> Copiar Script
+              <span class="ateky-ico-inline tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="13" height="13" x="9" y="9" rx="2" fill="currentColor" fill-opacity="0.16"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></span> Copiar Script
             </button>
           </div>
           <div class="code-snippet" style="background:#091938;margin-top:10px;">
@@ -2149,7 +2239,7 @@ Prazo repassado ao cliente: até 4 horas.
         </div>
 
         <div class="alert-box alert-info">
-          <i data-lucide="clock"></i>
+          <span class="ateky-ico-badge tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.15"/><polyline points="12 7 12 12 15.5 14"/></svg></span>
           <div>
             <strong>REGRA DO PRAZO AO CLIENTE:</strong> Mesmo que o NOC ou CGR ainda não tenha aberto a O.S ou repassado um horário exato, passe sempre ao cliente o prazo padrão de <strong>no máximo 4 horas</strong>.
           </div>
@@ -2163,7 +2253,7 @@ Prazo repassado ao cliente: até 4 horas.
     <section class="tab-content-panel" id="tab-videos">
       <div class="section-hero-card">
         <div class="section-hero-text">
-          <h2><i data-lucide="play-circle" class="anim-float" style="color:var(--navy);"></i> Central Completa de Vídeo Aulas</h2>
+          <h2><span class="ateky-ico-badge tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.16"/><polygon points="10 8 16 12 10 16 10 8" fill="currentColor" fill-opacity="0.25"/></svg></span> Central Completa de Vídeo Aulas</h2>
           <p>Todos os 5 vídeos práticos gravados pelo time técnico com passo a passo na íntegra de cada configuração.</p>
         </div>
       </div>
@@ -2186,8 +2276,8 @@ Prazo repassado ao cliente: até 4 horas.
               </p>
             </div>
             <div class="video-meta-bar">
-              <span><i data-lucide="clock"></i> ~1:28 min</span>
-              <span><i data-lucide="check"></i> 1080p HD</span>
+              <span><span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.15"/><polyline points="12 7 12 12 15.5 14"/></svg></span> ~1:28 min</span>
+              <span><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.14" stroke="none"/><path d="M20 6 9 17l-5-5"/></svg></span> 1080p HD</span>
             </div>
           </div>
         </div>
@@ -2209,8 +2299,8 @@ Prazo repassado ao cliente: até 4 horas.
               </p>
             </div>
             <div class="video-meta-bar">
-              <span><i data-lucide="clock"></i> ~7:01 min</span>
-              <span><i data-lucide="check"></i> 1080p HD</span>
+              <span><span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.15"/><polyline points="12 7 12 12 15.5 14"/></svg></span> ~7:01 min</span>
+              <span><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.14" stroke="none"/><path d="M20 6 9 17l-5-5"/></svg></span> 1080p HD</span>
             </div>
           </div>
         </div>
@@ -2232,8 +2322,8 @@ Prazo repassado ao cliente: até 4 horas.
               </p>
             </div>
             <div class="video-meta-bar">
-              <span><i data-lucide="clock"></i> ~7:22 min</span>
-              <span><i data-lucide="check"></i> 1080p HD</span>
+              <span><span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.15"/><polyline points="12 7 12 12 15.5 14"/></svg></span> ~7:22 min</span>
+              <span><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.14" stroke="none"/><path d="M20 6 9 17l-5-5"/></svg></span> 1080p HD</span>
             </div>
           </div>
         </div>
@@ -2255,8 +2345,8 @@ Prazo repassado ao cliente: até 4 horas.
               </p>
             </div>
             <div class="video-meta-bar">
-              <span><i data-lucide="clock"></i> ~13:41 min</span>
-              <span><i data-lucide="check"></i> 1080p HD</span>
+              <span><span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.15"/><polyline points="12 7 12 12 15.5 14"/></svg></span> ~13:41 min</span>
+              <span><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.14" stroke="none"/><path d="M20 6 9 17l-5-5"/></svg></span> 1080p HD</span>
             </div>
           </div>
         </div>
@@ -2278,8 +2368,8 @@ Prazo repassado ao cliente: até 4 horas.
               </p>
             </div>
             <div class="video-meta-bar">
-              <span><i data-lucide="clock"></i> ~16:45 min</span>
-              <span><i data-lucide="check"></i> 1080p HD</span>
+              <span><span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.15"/><polyline points="12 7 12 12 15.5 14"/></svg></span> ~16:45 min</span>
+              <span><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.14" stroke="none"/><path d="M20 6 9 17l-5-5"/></svg></span> 1080p HD</span>
             </div>
           </div>
         </div>
@@ -2301,8 +2391,8 @@ Prazo repassado ao cliente: até 4 horas.
               </p>
             </div>
             <div class="video-meta-bar">
-              <span><i data-lucide="clock"></i> ~08:43 min</span>
-              <span><i data-lucide="check"></i> 720p HD</span>
+              <span><span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.15"/><polyline points="12 7 12 12 15.5 14"/></svg></span> ~08:43 min</span>
+              <span><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.14" stroke="none"/><path d="M20 6 9 17l-5-5"/></svg></span> 720p HD</span>
             </div>
           </div>
         </div>
@@ -2324,8 +2414,8 @@ Prazo repassado ao cliente: até 4 horas.
               </p>
             </div>
             <div class="video-meta-bar">
-              <span><i data-lucide="clock"></i> ~13:24 min</span>
-              <span><i data-lucide="check"></i> 1080p HD</span>
+              <span><span class="ateky-ico-inline tone-amber" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="currentColor" fill-opacity="0.15"/><polyline points="12 7 12 12 15.5 14"/></svg></span> ~13:24 min</span>
+              <span><span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.14" stroke="none"/><path d="M20 6 9 17l-5-5"/></svg></span> 1080p HD</span>
             </div>
           </div>
         </div>
@@ -2343,7 +2433,7 @@ Prazo repassado ao cliente: até 4 horas.
     <section class="tab-content-panel" id="tab-avaliacao">
       <div class="section-hero-card">
         <div class="section-hero-text">
-          <h2><i data-lucide="qr-code" class="anim-pulse" style="color:var(--navy);"></i> Avaliação Oficial do Treinamento</h2>
+          <h2><span class="ateky-ico-badge tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="6" height="6" x="3" y="3" rx="1" fill="currentColor" fill-opacity="0.18"/><rect width="6" height="6" x="15" y="3" rx="1" fill="currentColor" fill-opacity="0.18"/><rect width="6" height="6" x="3" y="15" rx="1" fill="currentColor" fill-opacity="0.18"/><path d="M15 15h3v3"/><path d="M21 15v.01"/><path d="M15 21h6"/></svg></span> Avaliação Oficial do Treinamento</h2>
           <p>Registre sua presença, nota e feedback sobre o Módulo 14 de Configurações de ONU com a instrutora Márcia Cardoso (Trainee).</p>
         </div>
       </div>
@@ -2360,7 +2450,7 @@ Prazo repassado ao cliente: até 4 horas.
           </p>
           <div style="margin-top:20px;">
             <button type="button" class="btn-copy eval-qr-clickable" style="background:#070B1D;color:var(--navy-dark);padding:12px 24px;font-size:0.95rem;font-weight:800;">
-              <i data-lucide="qr-code" style="color:var(--red-main);"></i> Abrir QR Code de Avaliação
+              <span class="ateky-ico-inline tone-violet" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="6" height="6" x="3" y="3" rx="1" fill="currentColor" fill-opacity="0.18"/><rect width="6" height="6" x="15" y="3" rx="1" fill="currentColor" fill-opacity="0.18"/><rect width="6" height="6" x="3" y="15" rx="1" fill="currentColor" fill-opacity="0.18"/><path d="M15 15h3v3"/><path d="M21 15v.01"/><path d="M15 21h6"/></svg></span> Abrir QR Code de Avaliação
             </button>
           </div>
         </div>
@@ -2765,7 +2855,7 @@ Prazo repassado ao cliente: até 4 horas.`;
 
     navigator.clipboard.writeText(textToCopy).then(() => {
       const originalText = btn.innerHTML;
-      btn.innerHTML = '<i data-lucide="check"></i> Copiado com Sucesso!';
+      btn.innerHTML = '<span class="ateky-ico-inline tone-emerald" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="currentColor" fill-opacity="0.14" stroke="none"/><path d="M20 6 9 17l-5-5"/></svg></span> Copiado com Sucesso!';
       initLucide();
       setTimeout(() => {
         btn.innerHTML = originalText;
