@@ -592,7 +592,6 @@
       <button type="button" onclick="switchTab('tab-fiberhome-passo')">UNM</button>
       <button type="button" onclick="switchTab('tab-zte-passo')">NetNumen</button>
       <button type="button" onclick="switchTab('tab-videos')">Vídeos</button>
-      <button type="button" onclick="switchTab('tab-simulador')">Simulador</button>
     </nav>
     <button class="topbar-cta" type="button" onclick="switchTab('tab-avaliacao')">Avaliar</button>
   </header>
@@ -671,8 +670,8 @@
                           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>
                         </div>
                         <div>
-                          <div class="widget-label">5 Vídeo Aulas</div>
-                          <div class="widget-sub">Simulador Prático</div>
+                          <div class="widget-label">7 Vídeo Aulas</div>
+                          <div class="widget-sub">Treinamento Prático N1</div>
                         </div>
                       </div>
                     </div>
@@ -801,13 +800,10 @@
         <i data-lucide="alert-triangle"></i> 7. Port Forward & Rompimentos
       </button>
       <button class="tab-btn" data-tab="tab-videos">
-        <i data-lucide="play-circle"></i> 8. Central de Vídeos (Todos os 5)
-      </button>
-      <button class="tab-btn" data-tab="tab-simulador">
-        <i data-lucide="gamepad-2"></i> 9. Simulador Prático
+        <i data-lucide="play-circle"></i> 8. Central de Vídeos (Todos os 7)
       </button>
       <button class="tab-btn" data-tab="tab-avaliacao">
-        <i data-lucide="qr-code"></i> 10. Avaliação Oficial (QR Code)
+        <i data-lucide="qr-code"></i> 9. Avaliação Oficial (QR Code)
       </button>
     </div>
   
@@ -2234,50 +2230,6 @@ Prazo repassado ao cliente: até 4 horas.
               <span><i data-lucide="check"></i> 1080p HD</span>
             </div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ====================================================================
-         TAB 9: SIMULADOR PRÁTICO DE ATENDIMENTO (5 CENÁRIOS)
-         ==================================================================== -->
-    <section class="tab-content-panel" id="tab-simulador">
-      <div class="section-hero-card">
-        <div class="section-hero-text">
-          <h2><i data-lucide="gamepad-2" class="anim-pulse" style="color:var(--navy);"></i> Simulador Prático de Atendimento Técnico</h2>
-          <p>Teste seus reflexos de diagnóstico diante de situações reais enfrentadas pelo time de Helpdesk N1 da Ateky.</p>
-        </div>
-      </div>
-
-      <div class="simulator-container">
-        <!-- Sidebar de Cenários -->
-        <div class="scenario-sidebar">
-          <button class="scenario-btn active">
-            <i data-lucide="zap"></i> Cenário 1: Troca de Fonte 9V vs 12V
-          </button>
-          <button class="scenario-btn">
-            <i data-lucide="code"></i> Cenário 2: Script Falhou em Bridge
-          </button>
-          <button class="scenario-btn">
-            <i data-lucide="shuffle"></i> Cenário 3: Port Forwarding 7681
-          </button>
-          <button class="scenario-btn">
-            <i data-lucide="flame"></i> Cenário 4: Identificar Rompimento
-          </button>
-          <button class="scenario-btn">
-            <i data-lucide="sliders"></i> Cenário 5: Linkar ONU no NetNumen
-          </button>
-        </div>
-
-        <!-- Painel Ativo do Cenário -->
-        <div class="scenario-active-box">
-          <h3 id="scenario-title" style="font-size:1.25rem;font-weight:900;color:var(--navy-dark);margin-bottom:14px;">Carregando...</h3>
-          <div class="scenario-client-bubble" id="scenario-client">Carregando relato do cliente...</div>
-
-          <h4 style="font-size:0.95rem;font-weight:700;color:var(--navy-dark);margin-bottom:8px;">Qual a sua conduta técnica imediata?</h4>
-          <div class="scenario-options-grid" id="scenario-options"></div>
-
-          <div class="scenario-feedback-box" id="scenario-feedback"></div>
         </div>
       </div>
     </section>
