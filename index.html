@@ -10,8 +10,20 @@
   <style>
     :root {
       color-scheme: dark;
-      --navy: #070B1D;
+      --navy: #a78bfa;
+      --navy-dark: #F5F3FF;
       --navy-soft: #121A3D;
+      --navy-border: rgba(167, 139, 250, 0.38);
+      --navy-subtle: rgba(109, 40, 217, 0.16);
+      --red-main: #8b5cf6;
+      --red-light: #c4b5fd;
+      --red-dark: #ede9fe;
+      --red-border: rgba(139, 92, 246, 0.42);
+      --red-subtle: rgba(139, 92, 246, 0.14);
+      --text-main: #F5F3FF;
+      --text-muted: #cbd5e1;
+      --border-light: rgba(148, 163, 184, 0.32);
+      --radius-md: 14px;
       --blue: #243B7B;
       --violet: #6D28D9;
       --accent: #F5F3FF;
@@ -1207,7 +1219,7 @@
           <!-- 12V 2.0A Universal -->
           <div class="voltage-card" style="border-color:var(--navy);background:var(--navy-subtle);">
             <div class="voltage-header">
-              <div class="voltage-val" style="color:var(--navy-dark);">12.0 V ⭐</div>
+              <div class="voltage-val" style="color:var(--navy-dark);">12.0 V <svg class="ui-svg" viewBox="0 0 24 24" fill="#fbbf24" stroke="#fbbf24" stroke-width="1.5" style="width:16px;height:16px;" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
               <div class="voltage-amp" style="background:var(--navy);color:#ffffff;">2.0 A (UNIVERSAL)</div>
             </div>
             <ul class="voltage-list">
@@ -1454,47 +1466,92 @@
       <!-- Comparativo Bridge vs Router -->
       <div class="content-card">
         <div class="card-header-bar">
-          <div class="card-header-title">
-            <i data-lucide="git-commit" style="color:var(--navy);"></i> Comparativo Técnico: Modo Bridge vs Modo Router
+          <div class="card-header-title" style="display:flex;align-items:center;gap:10px;">
+            <span style="width:34px;height:34px;border-radius:10px;display:inline-grid;place-items:center;background:linear-gradient(135deg,rgba(109,40,217,0.32),rgba(56,189,248,0.22));border:1px solid rgba(167,139,250,0.45);color:#e9d5ff;flex-shrink:0;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M8.59 8.59 15.42 15.42"/><path d="M18 6h-5a2 2 0 0 0-2 2v3"/><path d="M6 18h5a2 2 0 0 0 2-2v-3"/></svg>
+            </span>
+            <span>Comparativo Técnico: Modo Bridge vs Modo Router</span>
           </div>
         </div>
 
-        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px;margin-bottom:24px;">
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px;margin-bottom:24px;">
           <!-- Modo Bridge -->
-          <div style="background:#070B1D;border:2px solid var(--navy-border);border-radius:var(--radius-md);padding:22px;border-top:5px solid var(--navy);">
-            <h3 style="color:var(--navy);font-size:1.2rem;font-weight:900;margin-bottom:8px;display:flex;align-items:center;gap:8px;">
-              <i data-lucide="layers"></i> <span class="status-dot status-dot-green" aria-hidden="true"></span> Modo Bridge (Ponte L2)
-            </h3>
-            <p style="color:var(--text-main);font-size:0.92rem;margin-bottom:12px;">
-              A ONU atua puramente como conversora de mídia óptica para ethernet. Ela <strong>não faz login PPPoE nem entrega IP DHCP</strong>.
+          <div style="background:linear-gradient(180deg,#0b132b 0%,#070B1D 100%);border:1px solid rgba(52,211,153,0.35);border-radius:16px;padding:24px;border-top:4px solid #10b981;box-shadow:0 14px 32px rgba(0,0,0,0.45);">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;">
+              <div style="display:flex;align-items:center;gap:12px;">
+                <span style="width:46px;height:46px;border-radius:12px;display:inline-grid;place-items:center;background:linear-gradient(135deg,rgba(16,185,129,0.22),rgba(6,182,212,0.16));border:1px solid rgba(52,211,153,0.45);box-shadow:0 0 18px rgba(16,185,129,0.22);color:#34d399;flex-shrink:0;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="13" width="8" height="6" rx="1.5"/>
+                    <rect x="14" y="13" width="8" height="6" rx="1.5"/>
+                    <path d="M6 13V9a6 6 0 0 1 12 0v4"/>
+                    <circle cx="6" cy="16" r="1" fill="currentColor"/>
+                    <circle cx="18" cy="16" r="1" fill="currentColor"/>
+                  </svg>
+                </span>
+                <div>
+                  <span style="display:inline-flex;align-items:center;gap:6px;font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#6ee7b7;">
+                    <span class="status-dot status-dot-green" aria-hidden="true"></span> Camada 2 • Transparente
+                  </span>
+                  <h3 style="color:#F5F3FF;font-size:1.22rem;font-weight:900;margin:2px 0 0;">
+                    Modo Bridge (Ponte L2)
+                  </h3>
+                </div>
+              </div>
+              <span style="padding:4px 10px;border-radius:999px;background:rgba(16,185,129,0.15);border:1px solid rgba(52,211,153,0.35);color:#6ee7b7;font-family:var(--font-mono);font-size:0.74rem;font-weight:800;">VLAN TAG</span>
+            </div>
+            <p style="color:#F5F3FF;font-size:0.92rem;margin-bottom:14px;line-height:1.6;">
+              A ONU atua puramente como conversora de mídia óptica para Ethernet. Ela <strong>não faz login PPPoE nem entrega IP DHCP</strong>.
             </p>
-            <ul style="font-size:0.88rem;color:var(--text-muted);margin-left:18px;margin-bottom:14px;line-height:1.7;">
+            <ul style="font-size:0.88rem;color:#cbd5e1;margin-left:18px;margin-bottom:16px;line-height:1.75;">
               <li>Utilizado quando o cliente possui roteador próprio (Huawei, ZTE, TP-Link, MikroTik).</li>
-              <li>A <strong>VLAN da região</strong> é marcada na porta <strong>LAN1</strong> da ONU (CVLAN Mode = Tag).</li>
-              <li>O roteador faz o discador PPPoE (Login = FHTT) e distribui os IPs na casa.</li>
+              <li>A <strong>VLAN da região</strong> é marcada na porta <strong>LAN1</strong> da ONU (<code>CVLAN Mode = Tag</code>).</li>
+              <li>O roteador faz o discador PPPoE (<code>Login = FHTT</code>) e distribui os IPs na casa.</li>
               <li><strong>Vantagem:</strong> O cliente gerencia seu Wi-Fi e portas sem conflito de Double NAT.</li>
             </ul>
-            <div style="background:var(--navy-subtle);border-radius:8px;padding:10px 14px;border:1px dashed var(--navy);font-size:0.85rem;color:var(--navy-dark);">
-              <svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg> <em>Analogia: A ONU é a tomada da parede. O roteador é o aparelho que você conecta e liga.</em>
+            <div style="background:rgba(16,185,129,0.1);border-radius:10px;padding:11px 14px;border:1px solid rgba(52,211,153,0.32);font-size:0.85rem;color:#d1fae5;display:flex;align-items:flex-start;gap:10px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px;" aria-hidden="true"><path d="M12 2v4"/><path d="m6.8 15-3.5 2"/><path d="m20.7 17-3.5-2"/><path d="M6.8 9 3.3 7"/><path d="m20.7 7-3.5 2"/><circle cx="12" cy="12" r="4"/></svg>
+              <span><strong>Referência prática:</strong> A ONU é a tomada óptica da parede; o roteador externo é o equipamento que disca, autentica e distribui a rede.</span>
             </div>
           </div>
 
           <!-- Modo Router -->
-          <div style="background:#070B1D;border:2px solid var(--red-border);border-radius:var(--radius-md);padding:22px;border-top:5px solid var(--red-main);">
-            <h3 style="color:var(--red-main);font-size:1.2rem;font-weight:900;margin-bottom:8px;display:flex;align-items:center;gap:8px;">
-              <i data-lucide="router"></i> <span class="status-dot status-dot-red" aria-hidden="true"></span> Modo Router (IPoE / DHCP)
-            </h3>
-            <p style="color:var(--text-main);font-size:0.92rem;margin-bottom:12px;">
-              A própria ONU autentica com a OLT através de seu MAC Address e roda o servidor DHCP interno.
+          <div style="background:linear-gradient(180deg,#121033 0%,#070B1D 100%);border:1px solid rgba(167,139,250,0.4);border-radius:16px;padding:24px;border-top:4px solid #8b5cf6;box-shadow:0 14px 32px rgba(0,0,0,0.45);">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;">
+              <div style="display:flex;align-items:center;gap:12px;">
+                <span style="width:46px;height:46px;border-radius:12px;display:inline-grid;place-items:center;background:linear-gradient(135deg,rgba(139,92,246,0.28),rgba(59,130,246,0.18));border:1px solid rgba(167,139,250,0.5);box-shadow:0 0 18px rgba(139,92,246,0.28);color:#c4b5fd;flex-shrink:0;">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="2" y="14" width="20" height="6" rx="2"/>
+                    <path d="M6 14v-4"/>
+                    <path d="M18 14v-4"/>
+                    <path d="M8.5 7.5a5 5 0 0 1 7 0"/>
+                    <path d="M6 5a8.5 8.5 0 0 1 12 0"/>
+                    <circle cx="6" cy="17" r="1" fill="currentColor"/>
+                    <circle cx="10" cy="17" r="1" fill="currentColor"/>
+                  </svg>
+                </span>
+                <div>
+                  <span style="display:inline-flex;align-items:center;gap:6px;font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:0.08em;color:#c4b5fd;">
+                    <span class="status-dot" style="background:#a78bfa;box-shadow:0 0 8px rgba(167,139,250,0.8);" aria-hidden="true"></span> Camada 3 • Gateway Ativo
+                  </span>
+                  <h3 style="color:#F5F3FF;font-size:1.22rem;font-weight:900;margin:2px 0 0;">
+                    Modo Router (IPoE / DHCP)
+                  </h3>
+                </div>
+              </div>
+              <span style="padding:4px 10px;border-radius:999px;background:rgba(139,92,246,0.2);border:1px solid rgba(167,139,250,0.4);color:#ddd6fe;font-family:var(--font-mono);font-size:0.74rem;font-weight:800;">NAT + WI-FI</span>
+            </div>
+            <p style="color:#F5F3FF;font-size:0.92rem;margin-bottom:14px;line-height:1.6;">
+              A própria ONU autentica com a OLT através de seu MAC Address e executa o servidor DHCP e roteamento interno.
             </p>
-            <ul style="font-size:0.88rem;color:var(--text-muted);margin-left:18px;margin-bottom:14px;line-height:1.7;">
-              <li>Padrão em residências que utilizam a ONU Wi-Fi como ponto central.</li>
+            <ul style="font-size:0.88rem;color:#cbd5e1;margin-left:18px;margin-bottom:16px;line-height:1.75;">
+              <li>Padrão em residências que utilizam a ONU Wi-Fi (ex: HG6245D) como ponto central.</li>
               <li>Autenticação via protocolo <strong>IPoE</strong> vinculada ao MAC da ONU no IXC.</li>
               <li>Se trocar a ONU, é <strong>obrigatório limpar o MAC</strong> no cadastro do cliente no IXC.</li>
-              <li>A ONU distribui faixas de IP 192.168.1.X diretamente nos cabos e Wi-Fi.</li>
+              <li>A ONU distribui faixas de IP <code>192.168.1.X</code> diretamente nos cabos e Wi-Fi.</li>
             </ul>
-            <div style="background:var(--red-subtle);border-radius:8px;padding:10px 14px;border:1px dashed var(--red-main);font-size:0.85rem;color:var(--red-dark);">
-              <svg class="ui-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"/><path d="M9 18h6"/><path d="M10 22h4"/></svg> <em>Analogia: A ONU é o porteiro com a chave que já abre a porta e entrega o serviço pronto.</em>
+            <div style="background:rgba(139,92,246,0.12);border-radius:10px;padding:11px 14px;border:1px solid rgba(167,139,250,0.35);font-size:0.85rem;color:#ede9fe;display:flex;align-items:flex-start;gap:10px;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#c4b5fd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink:0;margin-top:2px;" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+              <span><strong>Referência prática:</strong> A ONU é o gateway completo com a chave de acesso que autentica na operadora e já entrega Wi-Fi e IPs prontos.</span>
             </div>
           </div>
         </div>
@@ -2071,7 +2128,7 @@
           </div>
         </div>
 
-        <div style="background:var(--navy-dark);border-radius:var(--radius-md);padding:20px;color:#fff;margin:20px 0;border-left:5px solid var(--red-main);">
+        <div style="background:#0c132e;border:1px solid rgba(167,139,250,0.35);border-radius:var(--radius-md);padding:20px;color:#fff;margin:20px 0;border-left:5px solid #8b5cf6;">
           <div class="copy-header">
             <div style="font-weight:900;color:#ffffff;font-size:1rem;display:flex;align-items:center;gap:8px;">
               <i data-lucide="message-square" style="color:var(--red-light);"></i> Script Oficial para Anúncio no Grupo CS + NOC
